@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#09111f"/>
+  <rect x="60" y="60" width="1480" height="780" rx="28" fill="#101827" stroke="#243042"/>
+  <text x="110" y="135" fill="#9bd1ff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">PaperCSS</text>
+  <text x="110" y="185" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800">CSS-style selectors for OCR boxes</text>
+  <text x="110" y="230" fill="#a8b3c7" font-family="Inter, Arial, sans-serif" font-size="26">Built from tonight's LiteParse bounding boxes on a real PDF page.</text>
+  <rect x="110" y="280" width="640" height="460" rx="18" fill="#0b1220" stroke="#22304a"/>
+  <image x="130" y="300" width="600" height="420" href="../tmp/liteparse_exp/screenshots/page_1.png" preserveAspectRatio="xMidYMid meet"/>
+  <svg x="130" y="300" width="600" height="420" viewBox="0 0 612 792"><rect x="57.0" y="203.2" width="18.3" height="16.5" fill="#6ee7b7" fill-opacity="0.18" stroke="#6ee7b7" stroke-width="1.5" rx="2" />
+<rect x="75.3" y="203.2" width="81.6" height="16.5" fill="#6ee7b7" fill-opacity="0.18" stroke="#6ee7b7" stroke-width="1.5" rx="2" />
+<rect x="157.0" y="203.2" width="75.2" height="16.5" fill="#6ee7b7" fill-opacity="0.18" stroke="#6ee7b7" stroke-width="1.5" rx="2" /></svg>
+  <rect x="810" y="290" width="620" height="180" rx="18" fill="#0b1220" stroke="#22304a"/>
+  <text x="850" y="345" fill="#f8fafc" font-family="IBM Plex Mono, monospace" font-size="28">page.phrase('Executive Summary').line()</text>
+  <text x="850" y="395" fill="#6ee7b7" font-family="Inter, Arial, sans-serif" font-size="24">Matched 3 OCR boxes on the same semantic line.</text>
+  <text x="850" y="435" fill="#a8b3c7" font-family="Inter, Arial, sans-serif" font-size="22">This turns page geometry into a developer-friendly query surface.</text>
+  <rect x="810" y="510" width="620" height="220" rx="18" fill="#0b1220" stroke="#22304a"/>
+  <text x="850" y="560" fill="#f59e0b" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Shocking angle</text>
+  <text x="850" y="595" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="22">You can target a PDF header like a frontend developer targets a DOM node.</text>
+  <text x="850" y="640" fill="#60a5fa" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Contrarian take</text>
+  <text x="850" y="675" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="22">The missing layer in Document AI is often selectors, not another extraction model.</text>
+</svg>

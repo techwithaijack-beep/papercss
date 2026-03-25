@@ -1,0 +1,15 @@
+{
+  "name": "papercss",
+  "version": "0.1.0",
+  "description": "Spatial selectors for OCR and document AI outputs.",
+  "type": "module",
+  "bin": {
+    "papercss": "./bin/papercss.js"
+  },
+  "scripts": {
+    "demo": "node demo/build-demo.js",
+    "query": "node bin/papercss.js"
+  },
+  "keywords": ["ocr","document-ai","liteparse","selectors","layout","pdf"],
+  "license": "MIT"
+}
